@@ -1,5 +1,12 @@
 # po-parser
 
+> [!IMPORTANT]
+> This package moved to [`@eloqnt/po-parser`](https://www.npmjs.com/package/@eloqnt/po-parser), which continues from 2.2.1 with the same API. Its source now lives in [amannn/next-intl](https://github.com/amannn/next-intl/tree/main/packages/po-parser). This repository is archived.
+>
+> ```sh
+> npm uninstall po-parser && npm install @eloqnt/po-parser
+> ```
+
 Parses and serializes `.po` file content.
 
 Zero-dependency. ~2kb minified & gzipped.
